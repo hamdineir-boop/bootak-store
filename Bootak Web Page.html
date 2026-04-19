@@ -1,0 +1,2580 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <title>Bootak | أحذية رجالية</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <!-- ================= Facebook Pixel (ضع ID الخاص بك مكان YOUR_PIXEL_ID) ================= -->
+  <script>
+    !(function(f,b,e,v,n,t,s){
+      if(f.fbq) return;
+      n = f.fbq = function(){ n.callMethod ? n.callMethod.apply(n,arguments) : n.queue.push(arguments); };
+      if(!f._fbq) f._fbq = n;
+      n.push = n;
+      n.loaded = !0;
+      n.version = '2.0';
+      n.queue = [];
+      t = b.createElement(e);
+      t.async = !0;
+      t.src = 'https://connect.facebook.net/en_US/fbevents.js';
+      s = b.getElementsByTagName(e)[0];
+      s.parentNode.insertBefore(t,s);
+    })(window, document, 'script');
+
+    fbq('init', 'YOUR_PIXEL_ID');
+    fbq('track', 'PageView');
+  </script>
+  <noscript>
+    <img height="1" width="1" style="display:none"
+         src="https://www.facebook.com/tr?id=YOUR_PIXEL_ID&ev=PageView&noscript=1" alt="" />
+  </noscript>
+
+  <style>
+    :root {
+      --color-bg: #f3f3f5;
+      --color-bg-alt: #ececf0;
+      --color-card: #ffffff;
+
+      --color-dark: #141414;
+      --color-text: #222222;
+      --color-muted: #6b7280;
+
+      --color-primary: #c8a74a;
+      --color-primary-dark: #a8872e;
+
+      --color-border: #d4d4d8;
+      --color-border-strong: #bdbdc4;
+
+      --color-brown: #8a6a2f;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: var(--color-bg);
+      color: var(--color-text);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+    a { text-decoration: none; color: inherit; }
+    img { max-width: 100%; display: block; }
+
+    .page-shell {
+      width: 100%;
+      min-height: 100vh;
+      background: linear-gradient(180deg, #f7f7f9 0%, #ececf0 100%);
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 1rem;
+    }
+    .section { padding: 3rem 0; }
+    .section-title {
+      font-size: 1.5rem;
+      font-weight: 800;
+      margin-bottom: 1.5rem;
+      color: var(--color-dark);
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 0.6rem 1.4rem;
+      border-radius: 999px;
+      font-size: 0.95rem;
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: 0.2s;
+      white-space: nowrap;
+    }
+    .btn-primary {
+      background: radial-gradient(circle at top left, var(--color-primary) 0, #f7e4a5 80%);
+      color: #111;
+      font-weight: 600;
+      box-shadow: 0 8px 18px rgba(0,0,0,0.18);
+    }
+    .btn-primary:hover {
+      background: linear-gradient(135deg, var(--color-primary-dark), var(--color-primary));
+      transform: translateY(-1px);
+    }
+    .btn-ghost {
+      border-color: var(--color-primary);
+      color: var(--color-primary);
+      background: #fdf7e8;
+    }
+    .btn-ghost:hover { background: #f7e2a6; }
+
+    .btn-sm {
+      padding: 0.35rem 0.9rem;
+      font-size: 0.8rem;
+      box-shadow: none;
+    }
+
+    /* ===== Navbar ===== */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(20,20,20,0.96);
+      backdrop-filter: blur(16px);
+      border-bottom: 1px solid #1f2933;
+      color: #f9fafb;
+    }
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 90px;
+      gap: 1rem;
+    }
+
+    .nav-left {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      min-width: 0;
+    }
+
+    .logo { display:flex; align-items:center; gap:0.6rem; min-width:0; }
+    .logo-img {
+      height: 100px;
+      width: auto;
+      filter: drop-shadow(0 0 8px rgba(0,0,0,0.6));
+    }
+    .logo-text-small {
+      font-size: 0.9rem;
+      color: #e5e7eb;
+      white-space: nowrap;
+    }
+
+    .nav-menu-btn {
+      width: 38px;
+      height: 38px;
+      border-radius: 999px;
+      border: 1px solid #374151;
+      background: #111827;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 4px;
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+    .nav-menu-btn span {
+      display: block;
+      width: 16px;
+      height: 2px;
+      border-radius: 999px;
+      background: #e5e7eb;
+    }
+    .nav-menu-btn:hover {
+      background:#0b1220;
+    }
+
+    .nav-center {
+      display:flex;
+      align-items:center;
+      gap:1.2rem;
+      flex:1;
+      justify-content:center;
+      min-width:0;
+    }
+    .nav-links {
+      display:flex;
+      gap:1.2rem;
+      font-size:0.9rem;
+      color:#d1d5db;
+      flex-wrap:nowrap;
+      overflow-x:auto;
+      scrollbar-width:none;
+    }
+    .nav-links::-webkit-scrollbar { display:none; }
+    .nav-links a {
+      opacity:0.9;
+      position:relative;
+      white-space:nowrap;
+    }
+    .nav-links a::after {
+      content:"";
+      position:absolute;
+      right:0;
+      bottom:-6px;
+      width:0;
+      height:2px;
+      background:linear-gradient(90deg,var(--color-primary),var(--color-brown));
+      transition:width 0.2s;
+    }
+    .nav-links a:hover { opacity:1; color:#f9fafb; }
+    .nav-links a:hover::after { width:100%; }
+
+    .nav-actions {
+      display:flex;
+      align-items:center;
+      gap:0.8rem;
+      font-size:0.85rem;
+      color:#f9fafb;
+      flex-wrap:wrap;
+      justify-content:flex-end;
+    }
+    .nav-cart { display:flex; align-items:center; gap:0.35rem; cursor:pointer; }
+    .cart-badge {
+      background:var(--color-primary);
+      color:#111;
+      border-radius:999px;
+      padding:0.2rem 0.6rem;
+      font-size:0.8rem;
+      font-weight:700;
+    }
+    .currency {
+      border-radius:999px;
+      border:1px solid #374151;
+      padding:0.2rem 0.7rem;
+      font-size:0.8rem;
+      color:#e5e7eb;
+      background:#111827;
+    }
+    .user-greeting {
+      font-size:0.8rem;
+      color:var(--color-primary);
+      white-space:nowrap;
+    }
+
+    /* ===== Side Menu ===== */
+    .side-menu-overlay {
+      position:fixed;
+      inset:0;
+      background:rgba(0,0,0,0.45);
+      display:none;
+      z-index:50;
+    }
+    .side-menu-overlay.open { display:block; }
+    .side-menu {
+      position:absolute;
+      top:0; right:0;
+      width:260px;
+      max-width:80%;
+      height:100%;
+      background:#111827;
+      color:#e5e7eb;
+      padding:1.2rem 1rem;
+      box-shadow:-12px 0 32px rgba(0,0,0,0.45);
+      transform:translateX(100%);
+      transition:transform 0.22s ease-out;
+    }
+    .side-menu.open { transform:translateX(0); }
+    .side-menu-header {
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      margin-bottom:1rem;
+    }
+    .side-menu-title { font-weight:700; font-size:0.95rem; }
+    .side-menu-close {
+      background:transparent;
+      border:none;
+      color:#e5e7eb;
+      font-size:1.3rem;
+      cursor:pointer;
+    }
+    .side-menu-links {
+      display:flex;
+      flex-direction:column;
+      gap:0.7rem;
+      font-size:0.9rem;
+    }
+    .side-menu-links a { color:#e5e7eb; }
+    .side-menu-links a:hover { color:var(--color-primary); }
+
+    /* ===== Hero ===== */
+    .hero { padding:3rem 0 2.5rem; }
+    .hero-grid {
+      display:grid;
+      grid-template-columns:1.1fr 1fr;
+      gap:2rem;
+      align-items:center;
+    }
+    .hero-eyebrow {
+      font-size:0.8rem;
+      color:var(--color-muted);
+      margin-bottom:0.6rem;
+      letter-spacing:0.12em;
+      text-transform:uppercase;
+    }
+    .hero-title {
+      font-size:2.2rem;
+      font-weight:800;
+      margin-bottom:1rem;
+      color:var(--color-dark);
+    }
+    .hero-title span { color:var(--color-primary-dark); }
+    .hero-subtitle {
+      font-size:0.96rem;
+      color:var(--color-muted);
+      max-width:460px;
+      margin-bottom:1.7rem;
+    }
+    .hero-actions {
+      display:flex;
+      flex-wrap:wrap;
+      gap:0.9rem;
+      margin-bottom:1.5rem;
+    }
+    .hero-meta {
+      font-size:0.8rem;
+      color:var(--color-muted);
+      display:flex;
+      gap:1.4rem;
+      flex-wrap:wrap;
+    }
+
+    .hero-card {
+      background:radial-gradient(circle at top,#ffffff 0,#f3eee4 70%);
+      border-radius:1.5rem;
+      padding:1.2rem;
+      border:1px solid #e5d3aa;
+      box-shadow:0 18px 45px rgba(0,0,0,0.18);
+      transition: transform .18s ease, box-shadow .18s ease;
+    }
+    .hero-card:hover{
+      transform: translateY(-4px);
+      box-shadow:0 22px 55px rgba(0,0,0,0.22);
+    }
+    .hero-tag {
+      font-size:0.75rem;
+      color:var(--color-muted);
+      margin-bottom:0.4rem;
+      text-transform:uppercase;
+      letter-spacing:0.16em;
+    }
+    .hero-card-title {
+      font-weight:700;
+      margin-bottom:0.4rem;
+      color:var(--color-dark);
+    }
+    .hero-card p {
+      font-size:0.8rem;
+      color:var(--color-muted);
+    }
+
+    /* ✅ تعديل مهم: صورة الهيرو ما تطلع صغيرة (شبابي قوي) */
+    .hero-card-image {
+      margin:0.9rem 0 1rem;
+      border-radius:1rem;
+      overflow:hidden;
+      border:1px solid #e5d3aa;
+      height: 300px;                 /* ✅ أكبر */
+      background: linear-gradient(180deg,#fff, #f3f3f5);
+      padding:0;                     /* ✅ بدون padding عشان ما تصغر */
+      position:relative;
+    }
+    .hero-card-image::after{
+      content:"";
+      position:absolute;
+      inset:0;
+      background: radial-gradient(circle at 20% 10%, rgba(200,167,74,.18), transparent 55%);
+      pointer-events:none;
+    }
+    .hero-card-image img{
+      width:100%;
+      height:100%;
+      object-fit:cover;             /* ✅ مليانة وجميلة */
+      object-position:center;
+      transition: transform .28s ease, filter .28s ease;
+      filter: contrast(1.03) saturate(1.05);
+    }
+    .hero-card:hover .hero-card-image img{
+      transform: scale(1.05);
+      filter: contrast(1.06) saturate(1.08);
+    }
+
+    .hero-card-row {
+      display:flex;
+      justify-content:space-between;
+      align-items:baseline;
+      font-size:0.85rem;
+    }
+    .hero-price { font-weight:700; font-size:1rem; color:var(--color-primary-dark); }
+    .hero-price-old {
+      color:#9ca3af;
+      text-decoration:line-through;
+      font-size:0.8rem;
+      margin-left:0.4rem;
+    }
+    .hero-badge {
+      font-size:0.75rem;
+      background:rgba(34,197,94,0.08);
+      color:#15803d;
+      padding:0.15rem 0.6rem;
+      border-radius:999px;
+    }
+
+    /* ===== Grid helpers ===== */
+    .grid { display:grid; gap:1.2rem; }
+    .grid-3 { grid-template-columns:repeat(3,minmax(0,1fr)); }
+    .grid-4 { grid-template-columns:repeat(4,minmax(0,1fr)); }
+
+    /* ===== Products ===== */
+    .product-card {
+      background:var(--color-card);
+      border-radius:1.1rem;
+      border:1px solid var(--color-border);
+      overflow:hidden;
+      display:flex;
+      flex-direction:column;
+      box-shadow:0 10px 28px rgba(15,23,42,0.14); /* ✅ أقوى */
+      height: 100%;
+      transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease;
+    }
+    .product-card:hover{
+      transform: translateY(-5px);
+      box-shadow:0 18px 46px rgba(15,23,42,0.18);
+      border-color: rgba(200,167,74,.45);
+    }
+
+    /* ✅ تعديل مهم: صورة المنتج ما تطلع صغيرة */
+    .product-card-image-wrapper {
+      cursor:pointer;
+      position:relative;
+      height: 300px;                 /* ✅ أكبر */
+      overflow:hidden;
+      background: linear-gradient(180deg,#ffffff, #f3f3f5);
+      padding: 0;                    /* ✅ بدون padding */
+      border-bottom: 1px solid #eee;
+    }
+    .product-card-image-wrapper::after{
+      content:"";
+      position:absolute;
+      inset:0;
+      background: radial-gradient(circle at 25% 15%, rgba(200,167,74,.18), transparent 55%);
+      pointer-events:none;
+    }
+    .product-card-image-wrapper img{
+      width:100%;
+      height:100%;
+      object-fit:cover;              /* ✅ مليانة وشكلها قوي */
+      object-position:center;
+      transition: transform .28s ease, filter .28s ease;
+      filter: contrast(1.03) saturate(1.05);
+    }
+    .product-card:hover .product-card-image-wrapper img{
+      transform: scale(1.06);
+      filter: contrast(1.06) saturate(1.08);
+    }
+
+    .product-body { padding:0.9rem 1rem 1.1rem; display:flex; flex-direction:column; height:100%; }
+    .product-title {
+      font-size:0.95rem;
+      font-weight:700;
+      margin-bottom:0.3rem;
+      color:var(--color-dark);
+    }
+    .product-meta-top {
+      font-size:0.8rem;
+      color:var(--color-muted);
+      margin-bottom:0.6rem;
+    }
+    .product-meta-bottom {
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      margin-top:0.6rem;
+      gap:0.5rem;
+      flex-wrap:wrap;
+    }
+    .product-price {
+      font-weight:700;
+      color:var(--color-primary-dark);
+      font-size:0.95rem;
+    }
+    .product-old-price {
+      font-size:0.8rem;
+      color:#9ca3af;
+      text-decoration:line-through;
+      margin-right:0.4rem;
+    }
+    .size-select {
+      width:100%;
+      margin-top:0.4rem;
+      padding:0.35rem 0.6rem;
+      border-radius:999px;
+      border:1px solid var(--color-border);
+      font-size:0.85rem;
+      background:#f9fafb;
+      color:var(--color-text);
+    }
+    .color-label {
+      font-size:0.8rem;
+      color:var(--color-muted);
+      margin-top:0.4rem;
+      margin-top:auto;
+    }
+
+    /* ===== Categories ===== */
+    .category-card {
+      background:var(--color-card);
+      border-radius:1rem;
+      border:1px solid var(--color-border);
+      padding:0.9rem 1rem;
+      font-size:0.85rem;
+      box-shadow:0 8px 20px rgba(15,23,42,0.08);
+      height:100%;
+      display:flex;
+      flex-direction:column;
+      justify-content:space-between;
+    }
+    .category-title {
+      font-weight:700;
+      color:var(--color-dark);
+      margin-bottom:0.3rem;
+    }
+    .category-desc {
+      font-size:0.82rem;
+      color:var(--color-muted);
+    }
+
+    /* ===== Why ===== */
+    .why-grid {
+      display:grid;
+      grid-template-columns:repeat(4,minmax(0,1fr));
+      gap:1.1rem;
+    }
+    .why-item {
+      background:#ffffff;
+      border-radius:0.9rem;
+      padding:0.9rem;
+      border:1px solid var(--color-border);
+      font-size:0.85rem;
+      box-shadow:0 6px 15px rgba(15,23,42,0.08);
+      height:100%;
+    }
+    .why-label {
+      font-weight:600;
+      margin-bottom:0.25rem;
+      color:var(--color-dark);
+    }
+    .why-desc {
+      color:var(--color-muted);
+      font-size:0.8rem;
+    }
+
+    .section-alt { background:var(--color-bg-alt); }
+
+    /* ===== Cart / Checkout ===== */
+    .cart-wrapper {
+      padding:1.5rem 1.2rem;
+      background:#f9fafb;
+      border-radius:1.4rem;
+      border:1px solid var(--color-border);
+      box-shadow:0 14px 30px rgba(15,23,42,0.12);
+    }
+    .cart-empty {
+      font-size:0.9rem;
+      color:var(--color-muted);
+      padding:0.8rem 1rem;
+      background:#ffffff;
+      border-radius:0.9rem;
+      border:1px dashed var(--color-border);
+    }
+    .checkout-layout {
+      margin-top:1.2rem;
+      display:none;
+      gap:1.5rem;
+      grid-template-columns:minmax(0,2fr) minmax(0,1.3fr);
+    }
+
+    .checkout-main {
+      background:var(--color-card);
+      border-radius:1.1rem;
+      padding:1.2rem 1.2rem 1.4rem;
+      border:1px solid var(--color-border-strong);
+    }
+    .checkout-main-title {
+      font-size:1.1rem;
+      font-weight:700;
+      margin-bottom:0.6rem;
+      color:var(--color-dark);
+    }
+    .checkout-main-sub {
+      font-size:0.82rem;
+      color:var(--color-muted);
+      margin-bottom:1.2rem;
+    }
+    .checkout-grid {
+      display:grid;
+      grid-template-columns:repeat(2,minmax(0,1fr));
+      gap:0.8rem;
+      margin-bottom:1.2rem;
+    }
+    .field {
+      display:flex;
+      flex-direction:column;
+      gap:0.2rem;
+      font-size:0.8rem;
+    }
+    .field label { color:var(--color-dark); }
+    .field input,
+    .field textarea,
+    .field select {
+      padding:0.4rem 0.6rem;
+      border-radius:0.5rem;
+      border:1px solid var(--color-border);
+      font-size:0.85rem;
+      font-family:inherit;
+      background:#f9fafb;
+      color:var(--color-text);
+    }
+    .field textarea {
+      resize:vertical;
+      min-height:60px;
+    }
+    .field.full { grid-column: 1 / -1; }
+
+    .payment-method {
+      font-size:0.85rem;
+      margin-bottom:0.8rem;
+      color:var(--color-dark);
+    }
+    .payment-method span {
+      font-weight:600;
+      color:var(--color-primary-dark);
+    }
+    .note-small {
+      font-size:0.75rem;
+      color:var(--color-muted);
+      margin-top:0.3rem;
+    }
+
+    .checkout-action {
+      margin-top:1rem;
+      display:flex;
+      flex-direction:column;
+      gap:0.4rem;
+    }
+
+    .cod-warning {
+      background:#fff4f3;
+      border:1px solid #fbc4c4;
+      border-radius:1rem;
+      padding:1rem 1.1rem;
+      margin-bottom:1.2rem;
+      font-size:0.85rem;
+      color:#7f1d1d;
+    }
+    .cod-warning h4 {
+      font-size:0.95rem;
+      font-weight:700;
+      margin-bottom:0.4rem;
+      color:#991b1b;
+    }
+    .cod-warning ul {
+      padding-right:1.1rem;
+      margin-top:0.4rem;
+    }
+    .cod-warning li {
+      margin-bottom:0.3rem;
+      line-height:1.6;
+    }
+
+    .terms-check {
+      margin-top:0.4rem;
+      font-size:0.82rem;
+      color:var(--color-dark);
+      display:flex;
+      gap:0.45rem;
+      align-items:flex-start;
+    }
+    .terms-check input[type="checkbox"] { margin-top:0.2rem; }
+
+    .checkout-summary { position:relative; }
+    .summary-card {
+      background:var(--color-card);
+      border-radius:1.1rem;
+      padding:1.2rem 1.2rem 1.3rem;
+      border:1px solid var(--color-border-strong);
+      position:sticky;
+      top:96px;
+    }
+    .summary-title {
+      font-size:1rem;
+      font-weight:700;
+      margin-bottom:0.8rem;
+      color:var(--color-dark);
+    }
+    .cart-items {
+      list-style:none;
+      margin-top:0.3rem;
+      margin-bottom:0.8rem;
+      border-bottom:1px solid #e5e7eb;
+    }
+    .cart-item {
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      font-size:0.85rem;
+      padding:0.4rem 0;
+      gap:0.5rem;
+    }
+    .cart-item-main { flex:1; }
+    .cart-item-name { font-weight:600; color:var(--color-dark); }
+    .cart-item-meta { color:var(--color-muted); font-size:0.78rem; }
+    .cart-item-remove {
+      font-size:0.8rem;
+      color:#b91c1c;
+      cursor:pointer;
+    }
+
+    .cart-total {
+      display:flex;
+      justify-content:space-between;
+      font-size:0.88rem;
+      margin-top:0.3rem;
+      color:var(--color-dark);
+    }
+    .cart-total strong { font-weight:700; }
+
+    .cart-summary-block { margin-top:0.3rem; padding-top:0.4rem; }
+
+    .shipping-info {
+      margin-top:0.9rem;
+      font-size:0.8rem;
+      color:var(--color-dark);
+      background:#fffbeb;
+      border-radius:0.7rem;
+      padding:0.6rem 0.7rem;
+      border:1px solid #facc15;
+    }
+
+    .free-ship {
+      margin-top:0.9rem;
+      font-size:0.8rem;
+    }
+    .free-ship-text { color:var(--color-dark); }
+    .free-ship-bar {
+      width:100%;
+      height:6px;
+      border-radius:999px;
+      background:#e5e7eb;
+      overflow:hidden;
+      margin-top:0.35rem;
+    }
+    .free-ship-bar-inner {
+      height:100%;
+      width:0;
+      background:linear-gradient(90deg,var(--color-primary),var(--color-brown));
+      transition:width 0.25s ease-out;
+    }
+
+    /* ===== Auth ===== */
+    .auth-wrapper {
+      display:grid;
+      grid-template-columns:repeat(2,minmax(0,1fr));
+      gap:1.5rem;
+    }
+    .auth-card {
+      background:var(--color-card);
+      border-radius:1rem;
+      border:1px solid var(--color-border);
+      padding:1.2rem 1rem;
+      font-size:0.85rem;
+      box-shadow:0 8px 20px rgba(15,23,42,0.12);
+      height:100%;
+    }
+    .auth-card h3 {
+      font-size:1rem;
+      margin-bottom:0.8rem;
+      color:var(--color-dark);
+    }
+    .auth-note {
+      font-size:0.78rem;
+      color:var(--color-muted);
+      margin-top:0.4rem;
+    }
+
+    /* ===== Orders ===== */
+    .order-card {
+      background:var(--color-card);
+      border-radius:1rem;
+      border:1px solid var(--color-border);
+      padding:0.9rem 1rem;
+      font-size:0.85rem;
+      box-shadow:0 8px 20px rgba(15,23,42,0.12);
+    }
+    .order-header {
+      display:flex;
+      justify-content:space-between;
+      gap:0.6rem;
+      margin-bottom:0.4rem;
+      font-weight:600;
+      color:var(--color-dark);
+    }
+    .order-meta {
+      font-size:0.8rem;
+      color:var(--color-muted);
+      margin-bottom:0.4rem;
+    }
+    .order-items {
+      margin-top:0.4rem;
+      padding-right:1rem;
+      list-style:disc;
+      font-size:0.8rem;
+      color:var(--color-dark);
+    }
+
+    /* ===== Reviews ===== */
+    .reviews-grid {
+      display:grid;
+      grid-template-columns:repeat(3,minmax(0,1fr));
+      gap:1.1rem;
+    }
+    .review-card {
+      background:var(--color-card);
+      border-radius:1rem;
+      border:1px solid var(--color-border);
+      padding:1rem 1rem 1.1rem;
+      font-size:0.85rem;
+      box-shadow:0 8px 20px rgba(15,23,42,0.12);
+      height:100%;
+    }
+    .review-header {
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      margin-bottom:0.3rem;
+    }
+    .review-name { font-weight:600; color:var(--color-dark); }
+    .review-meta { font-size:0.75rem; color:var(--color-muted); margin-bottom:0.4rem; }
+    .review-text { font-size:0.85rem; color:var(--color-text); }
+    .stars { font-size:0.8rem; color:#facc15; }
+
+    /* ===== FAQ ===== */
+    .faq-list { display:flex; flex-direction:column; gap:0.9rem; }
+    .faq-item {
+      background:var(--color-card);
+      border-radius:0.9rem;
+      border:1px solid var(--color-border);
+      padding:0.9rem 1rem;
+      font-size:0.85rem;
+      box-shadow:0 6px 15px rgba(15,23,42,0.08);
+      height:100%;
+    }
+    .faq-question {
+      font-weight:600;
+      color:var(--color-dark);
+      margin-bottom:0.3rem;
+    }
+    .faq-answer {
+      color:var(--color-muted);
+      font-size:0.84rem;
+    }
+
+    /* ===== Footer ===== */
+    footer {
+      border-top:1px solid #111827;
+      padding:1.8rem 0 2rem;
+      font-size:0.8rem;
+      background:#111827;
+      color:#f9fafb;
+    }
+    .footer-top {
+      display:flex;
+      flex-wrap:wrap;
+      justify-content:space-between;
+      gap:1.5rem;
+      margin-bottom:1rem;
+    }
+    .footer-links {
+      display:flex;
+      flex-wrap:wrap;
+      gap:1rem;
+    }
+    .footer-links a { color:#e5e7eb; }
+    .footer-links a:hover { color:var(--color-primary); }
+
+    /* ===== Size Guide ===== */
+    .size-guide-wrapper {
+      display:grid;
+      grid-template-columns:repeat(2,minmax(0,1fr));
+      gap:1.5rem;
+    }
+    .size-guide-card {
+      background:var(--color-card);
+      border:1px solid var(--color-border);
+      border-radius:1rem;
+      padding:1rem 1.2rem;
+      box-shadow:0 8px 20px rgba(15,23,42,0.08);
+      font-size:0.85rem;
+      height:100%;
+    }
+    .size-guide-card h3 {
+      font-size:1rem;
+      margin-bottom:0.7rem;
+      color:var(--color-dark);
+    }
+    .size-table {
+      width:100%;
+      border-collapse:collapse;
+      font-size:0.8rem;
+      margin-bottom:0.6rem;
+    }
+    .size-table th,
+    .size-table td {
+      border:1px solid var(--color-border);
+      padding:0.4rem 0.5rem;
+      text-align:center;
+    }
+    .size-table th {
+      background:#f4f4f7;
+      font-weight:700;
+      color:var(--color-dark);
+    }
+
+    /* ===== Product Modal ===== */
+    .product-modal-overlay {
+      position:fixed;
+      inset:0;
+      background:rgba(15,23,42,0.6);
+      display:none;
+      align-items:center;
+      justify-content:center;
+      z-index:60;
+    }
+    .product-modal-overlay.open { display:flex; }
+    .product-modal {
+      background:#ffffff;
+      border-radius:1.2rem;
+      max-width:720px;
+      width:94%;
+      max-height:90vh;
+      overflow-y:auto;
+      padding:1.2rem 1.4rem 1.4rem;
+      box-shadow:0 20px 60px rgba(0,0,0,0.35);
+    }
+    .product-modal-header {
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      margin-bottom:0.8rem;
+    }
+    .product-modal-title {
+      font-size:1.05rem;
+      font-weight:700;
+      color:var(--color-dark);
+    }
+    .product-modal-close {
+      border:none;
+      background:transparent;
+      font-size:1.4rem;
+      cursor:pointer;
+    }
+    .product-modal-body {
+      display:grid;
+      grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);
+      gap:1rem;
+    }
+    .product-modal-main-img {
+      border-radius:1rem;
+      overflow:hidden;
+      border:1px solid var(--color-border);
+      height: 320px;
+      background:#ffffff;
+      padding: 10px;
+    }
+    /* ✅ المودال: عرض كامل بدون قص */
+    .product-modal-main-img img {
+      width:100%;
+      height:100%;
+      object-fit:contain;
+      object-position:center;
+      display:block;
+    }
+    .product-modal-thumbs {
+      display:flex;
+      gap:0.4rem;
+      margin-top:0.4rem;
+      overflow-x:auto;
+    }
+    .product-modal-thumb {
+      width:64px;
+      height:64px;
+      border-radius:0.75rem;
+      overflow:hidden;
+      border:1px solid var(--color-border);
+      cursor:pointer;
+      flex-shrink:0;
+      background:#f4f4f7;
+    }
+    .product-modal-thumb img {
+      width:100%;
+      height:100%;
+      object-fit:cover;
+    }
+    .product-modal-thumb.active { border-color:var(--color-primary); }
+    .product-modal-right { font-size:0.86rem; }
+    .product-modal-price {
+      font-size:1rem;
+      font-weight:700;
+      color:var(--color-primary-dark);
+      margin-bottom:0.4rem;
+    }
+    .product-modal-desc {
+      color:var(--color-muted);
+      margin-bottom:0.6rem;
+    }
+    .product-modal-extra {
+      font-size:0.8rem;
+    }
+
+    /* ===== Add-to-cart Popup (وسط الشاشة + Progress) ===== */
+    .cart-popup {
+      position: fixed;
+      inset: 0;
+      z-index: 70;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      pointer-events: none;
+    }
+    .cart-popup.open {
+      display: flex;
+      pointer-events: auto;
+    }
+    .cart-popup-inner {
+      background: #111827;
+      color: #f9fafb;
+      border-radius: 1rem;
+      padding: 1rem 1.2rem;
+      box-shadow: 0 12px 30px rgba(0,0,0,0.4);
+      min-width: 280px;
+      max-width: 420px;
+      font-size: 0.9rem;
+    }
+    .cart-popup-text {
+      margin-bottom: 0.6rem;
+      font-weight: 600;
+    }
+    .cart-popup-progress {
+      margin-bottom: 0.7rem;
+    }
+    .cart-popup-progress-text {
+      font-size: 0.8rem;
+      color: #e5e7eb;
+      margin-bottom: 0.25rem;
+    }
+    .cart-popup-progress-bar {
+      width: 100%;
+      height: 6px;
+      border-radius: 999px;
+      background: #374151;
+      overflow: hidden;
+    }
+    .cart-popup-progress-bar-inner {
+      height: 100%;
+      width: 0;
+      background: linear-gradient(90deg, var(--color-primary), var(--color-brown));
+      transition: width 0.25s ease-out;
+    }
+    .cart-popup-actions {
+      display: flex;
+      gap: 0.5rem;
+      justify-content: flex-start;
+      flex-wrap: wrap;
+    }
+
+    /* ===== Responsive ===== */
+    @media (max-width:900px) {
+      .hero-grid { grid-template-columns:1fr; }
+      .grid-3 { grid-template-columns:repeat(2,minmax(0,1fr)); }
+      .grid-4 { grid-template-columns:repeat(2,minmax(0,1fr)); }
+      .why-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+      .reviews-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+      .nav { height:80px; }
+      .logo-img { height:84px; }
+      .checkout-grid { grid-template-columns:1fr; }
+      .auth-wrapper { grid-template-columns:1fr; }
+      .checkout-layout { grid-template-columns:1fr; }
+      .summary-card { position:static; }
+      .size-guide-wrapper { grid-template-columns:1fr; }
+      .product-modal-body { grid-template-columns:1fr; }
+
+      .product-card-image-wrapper { height: 260px; } /* ✅ أكبر */
+      .hero-card-image { height: 270px; }          /* ✅ أكبر */
+      .product-modal-main-img { height: 280px; }
+    }
+    @media (max-width:600px) {
+      .grid-3,
+      .grid-4,
+      .why-grid,
+      .reviews-grid { grid-template-columns:1fr; }
+      .section { padding:2.4rem 0; }
+      .nav-center { display:none; }
+      .nav { height:auto; padding: 10px 0; }
+      .logo-img { height:70px; }
+
+      .product-card-image-wrapper { height: 240px; } /* ✅ أكبر */
+      .hero-card-image { height: 240px; }           /* ✅ أكبر */
+      .product-modal-main-img { height: 240px; }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="page-shell">
+    <!-- ===== Navbar ===== -->
+    <header>
+      <div class="container">
+        <div class="nav">
+          <div class="nav-left">
+            <button class="nav-menu-btn" type="button" onclick="toggleSideMenu()">
+              <span></span><span></span><span></span>
+            </button>
+            <div class="logo">
+              <img src="bootak-logo.png" alt="Bootak Logo" class="logo-img" />
+              <div class="logo-text-small">Bootak – أحذية رجالية</div>
+            </div>
+          </div>
+
+          <div class="nav-center">
+            <nav class="nav-links">
+              <a href="#hero">الرئيسية</a>
+              <a href="#packages">البكجات</a>
+              <a href="#slippers">البوابيج والشباشب</a>
+              <a href="#cart-section">الدفع</a>
+              <a href="#why">ليش Bootak؟</a>
+            </nav>
+          </div>
+
+          <div class="nav-actions">
+            <div class="currency">ILS ₪</div>
+            <button class="btn btn-ghost" type="button" onclick="openDirectWhatsApp()">
+              راسلنا عبر الواتساب
+            </button>
+            <div class="nav-cart" onclick="scrollToCart()">
+              <span>السلة</span>
+              <span id="cart-count" class="cart-badge">0</span>
+            </div>
+            <div id="user-greeting" class="user-greeting"></div>
+            <button id="logout-btn" class="btn btn-ghost" type="button"
+                    onclick="logoutUser()" style="display:none;">
+              خروج
+            </button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- ===== Side Menu ===== -->
+    <div id="side-menu-overlay" class="side-menu-overlay" onclick="toggleSideMenu(false)">
+      <div id="side-menu" class="side-menu" onclick="event.stopPropagation()">
+        <div class="side-menu-header">
+          <div class="side-menu-title">القائمة</div>
+          <button class="side-menu-close" type="button" onclick="toggleSideMenu(false)">×</button>
+        </div>
+        <div class="side-menu-links">
+          <a href="#products" onclick="toggleSideMenu(false)">الأحذية</a>
+          <a href="#packages" onclick="toggleSideMenu(false)">البكجات</a>
+          <a href="#slippers" onclick="toggleSideMenu(false)">البوابيج والشباشب</a>
+          <a href="#boxers" onclick="toggleSideMenu(false)">البوكسرات</a>
+          <a href="#swim-shorts" onclick="toggleSideMenu(false)">شورطات سباحة</a>
+          <a href="#accessories" onclick="toggleSideMenu(false)">إكسسوارات شبابية</a>
+          <a href="#categories" onclick="toggleSideMenu(false)">الأقسام العامة</a>
+          <a href="#size-guide" onclick="toggleSideMenu(false)">جدول المقاسات</a>
+          <a href="#auth" onclick="toggleSideMenu(false)">حسابي</a>
+          <a href="#orders" onclick="toggleSideMenu(false)">طلباتي</a>
+          <a href="#reviews" onclick="toggleSideMenu(false)">آراء العملاء</a>
+          <a href="#faq" onclick="toggleSideMenu(false)">الأسئلة المتكررة</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== Hero ===== -->
+    <main>
+      <section id="hero" class="hero">
+        <div class="container hero-grid">
+          <div>
+            <div class="hero-eyebrow">Collection</div>
+            <h1 class="hero-title">
+              حذاء مريح وخفيف، شكله رسمي وكاجوال بنفس الوقت.<br />
+              السعر فقط <span>180 شيكل</span>.
+            </h1>
+            <p class="hero-subtitle">
+              حذاء قماشي بنعل مريح وخفيف، مناسب للدوام والطلعة والسفر.
+              متوفر بعدة ألوان (أبيض، بيج، زيتي، سكني، كاكي، أزرق) ومقاسات من 40 لحد 47،
+              مع خيار الدفع عند الاستلام داخل فلسطين. مدة الاستلام المتوقعة من 10 إلى 12 يوم عمل.
+            </p>
+            <div class="hero-actions">
+              <a href="#products" class="btn btn-primary">شوف الألوان المتوفرة</a>
+              <a href="#packages" class="btn btn-ghost">شوف البكجات الموفّرة</a>
+              <a href="#slippers" class="btn btn-ghost">البوابيج والشباشب</a>
+              <a href="#boxers" class="btn btn-ghost">شوف البوكسرات</a>
+              <a href="#swim-shorts" class="btn btn-ghost">شورطات السباحة</a>
+              <a href="#cart-section" class="btn btn-ghost">انتقل لصفحة الدفع</a>
+            </div>
+            <div class="hero-meta">
+              <span>✔ السعر ثابت: 180 شيكل للزوج</span>
+              <span>✔ المقاسات المتوفرة: 40 – 47</span>
+              <span>✔ الدفع عند الاستلام داخل فلسطين</span>
+              <span>✔ مدة الاستلام: 10 – 12 يوم عمل</span>
+              <span>✔ في بكجات + بوابيج/شباشب + بوكسرات + شورطات سباحة + إكسسوارات</span>
+            </div>
+          </div>
+
+          <div class="hero-card">
+            <div class="hero-tag">الأكثر طلبًا</div>
+            <div class="hero-card-title">أبيض مع جلد بني</div>
+            <p>خامة قماش مهوّاة، نعل مريح ومرن، وتفاصيل جلد بني تعطيه شكل مرتب مع الجينز أو القماش.</p>
+            <div class="hero-card-image">
+              <img src="boot-white.jpg" alt="أبيض مع جلد بني" />
+            </div>
+            <div class="hero-card-row">
+              <div>
+                <span class="hero-price">180 شيكل</span>
+                <span class="hero-price-old">بدل 220 شيكل</span>
+              </div>
+              <div class="hero-badge">متوفر من 40 – 47</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== Products ===== -->
+      <section id="products" class="section">
+        <div class="container">
+          <h2 class="section-title">الألوان المتوفرة – السعر 180 شيكل</h2>
+          <div id="products-grid" class="grid grid-3"></div>
+        </div>
+      </section>
+
+      <!-- ===== Packages ===== -->
+      <section id="packages" class="section section-alt">
+        <div class="container">
+          <h2 class="section-title">البكجات الموفّرة – حذاء + جاكيت + لفحة</h2>
+          <p class="note-small" style="margin-bottom:1rem;">
+            اختار من الكرت نفسه: مقاس الحذاء + نوع الجاكيت + شكل اللفحة، وبنجهّز البكج حسب اختيارك.
+          </p>
+          <div id="packages-grid" class="grid grid-3"></div>
+          <p class="note-small" style="margin-top:1rem;">
+            البكجات الحالية تمهيدية، تقدر تغيّر الصور والأسعار لاحقًا حسب المخزون الحقيقي.
+          </p>
+        </div>
+      </section>
+
+      <!-- ===== Slippers (بوابيج وشباشب) ===== -->
+      <section id="slippers" class="section">
+        <div class="container">
+          <h2 class="section-title">البوابيج والشباشب – راحة للبيت والطلعة</h2>
+          <p class="note-small" style="margin-bottom:1rem;">
+            بوابيج/شباشب مريحة للبيت والطلعات السريعة. حالياً صور وأصناف تجريبية،
+            وبكرة لما تبعت الصور الحقيقية بنركّبهم مباشرة.
+          </p>
+          <div id="slippers-grid" class="grid grid-3"></div>
+        </div>
+      </section>
+
+      <!-- ===== Boxers ===== -->
+      <section id="boxers" class="section section-alt">
+        <div class="container">
+          <h2 class="section-title">البوكسرات القطنية – راحة يومية</h2>
+          <p class="note-small" style="margin-bottom:1rem;">
+            بوكسر قماشي مريح، ألوان أساسية، مناسب للبس اليومي.
+          </p>
+          <div id="boxers-grid" class="grid grid-3"></div>
+        </div>
+      </section>
+
+      <!-- ===== Swim Shorts ===== -->
+      <section id="swim-shorts" class="section">
+        <div class="container">
+          <h2 class="section-title">شورطات سباحة – صيفية ومريحة</h2>
+          <p class="note-small" style="margin-bottom:1rem;">
+            شورطات سباحة تخفيفية، تنشف بسرعة. حالياً الصور مجرد بلايس هولدر لحد ما تضيف صور الشورطات الحقيقية.
+          </p>
+          <div id="swim-grid" class="grid grid-3"></div>
+        </div>
+      </section>
+
+      <!-- ===== Accessories (إكسسوارات شبابية) ===== -->
+      <section id="accessories" class="section section-alt">
+        <div class="container">
+          <h2 class="section-title">إكسسوارات شبابية</h2>
+          <p class="note-small" style="margin-bottom:1rem;">
+            قسم مخصص للإكسسوارات الشبابية اللي بتكمّل اللوك: طواقي، كابات، محافظ، أساور، نظارات شمسية وغيرهم.
+          </p>
+          <div class="grid grid-4">
+            <div class="category-card">
+              <div class="category-title">طواقي وكابات شبابية</div>
+              <div class="category-desc">كابات وطواقي بسترة، للشارع والجامعة والرياضة.</div>
+            </div>
+            <div class="category-card">
+              <div class="category-title">محافظ رجالية</div>
+              <div class="category-desc">محافظ جلدية بسيطة وعملية، فيها مكان للكاش والكروت وبطاقة الهوية.</div>
+            </div>
+            <div class="category-card">
+              <div class="category-title">أساور / سبحة</div>
+              <div class="category-desc">أساور وسَبَح خفيفة تعطي لمسة إضافية للستايل اليومي.</div>
+            </div>
+            <div class="category-card">
+              <div class="category-title">نظارات شمسية</div>
+              <div class="category-desc">نظارات شمسية شبابية بعدة أشكال، تحمي العين وتكمل اللوك.</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== Categories ===== -->
+      <section id="categories" class="section">
+        <div class="container">
+          <h2 class="section-title">أقسام للشباب واحتياجاتهم اليومية</h2>
+          <div class="grid grid-4">
+            <div class="category-card">
+              <div class="category-title">جاكيتات</div>
+              <div class="category-desc">جاكيتات شتوية وخفيفة، تناسب الدوام والطلعات اليومية.</div>
+            </div>
+            <div class="category-card">
+              <div class="category-title">طواقي وكابات</div>
+              <div class="category-desc">طواقي وكابات شبابية للستريت ستايل والرياضة.</div>
+            </div>
+            <div class="category-card">
+              <div class="category-title">محافظ رجالية</div>
+              <div class="category-desc">محافظ جلدية عملية تحفظ الكاش والكروت بشكل مرتب.</div>
+            </div>
+            <div class="category-card">
+              <div class="category-title">لفحات / سكارفات</div>
+              <div class="category-desc">لفحات تحمي من البرد وتكمل اللوك الشتوي.</div>
+            </div>
+            <div class="category-card">
+              <div class="category-title">تريننجات رياضية</div>
+              <div class="category-desc">تريننجات للرياضة وللبيت، مريحة وخفيفة على الجسم.</div>
+            </div>
+            <div class="category-card">
+              <div class="category-title">شنط ظهر</div>
+              <div class="category-desc">شنط ظهر للشغل، الجامعة، والسفر القصير.</div>
+            </div>
+            <div class="category-card">
+              <div class="category-title">جوارب قطنية</div>
+              <div class="category-desc">جوارب قطنية مريحة للبس اليومي مع الأحذية.</div>
+            </div>
+            <div class="category-card">
+              <div class="category-title">بوكسرات قطنية</div>
+              <div class="category-desc">بوكسرات بألوان أساسية، متوفرة من S لحد 3XL.</div>
+            </div>
+          </div>
+          <p class="note-small" style="margin-top:1rem;">
+            هذه الأقسام تجهيز للمستقبل، لما توسّع Bootak بمنتجات أكثر.
+          </p>
+        </div>
+      </section>
+
+      <!-- ===== Size Guide ===== -->
+      <section id="size-guide" class="section section-alt">
+        <div class="container">
+          <h2 class="section-title">جدول المقاسات (استرشادي)</h2>
+          <p class="note-small" style="margin-bottom:1rem;">
+            المقاسات تقريبية وقد يختلف القياس قليلاً حسب الموديل. الأفضل إنك تقيس على قطعة عندك وتقارن بالأرقام.
+          </p>
+          <div class="size-guide-wrapper">
+            <div class="size-guide-card">
+              <h3>جدول مقاسات البوكسرات (محيط الخصر)</h3>
+              <table class="size-table">
+                <thead>
+                  <tr>
+                    <th>المقاس</th>
+                    <th>محيط الخصر (سم)</th>
+                    <th>مقاس بنطال تقريبي</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr><td>S</td><td>70 – 80</td><td>28 – 30</td></tr>
+                  <tr><td>M</td><td>80 – 90</td><td>30 – 32</td></tr>
+                  <tr><td>L</td><td>90 – 100</td><td>32 – 34</td></tr>
+                  <tr><td>XL</td><td>100 – 110</td><td>34 – 36</td></tr>
+                  <tr><td>2XL</td><td>110 – 120</td><td>36 – 38</td></tr>
+                  <tr><td>3XL</td><td>120 – 130</td><td>38 – 40</td></tr>
+                </tbody>
+              </table>
+              <p class="note-small">
+                لقياس الخصر: خذ متر وألفه حول منطقة الخصر (فوق عظمة الحوض) بدون ما يكون مشدود كثير.
+              </p>
+            </div>
+
+            <div class="size-guide-card">
+              <h3>جدول مقاسات الجاكيتات والتريننجات (تقريبي)</h3>
+              <table class="size-table">
+                <thead>
+                  <tr>
+                    <th>المقاس</th>
+                    <th>محيط الصدر (سم)</th>
+                    <th>الطول المناسب (سم)</th>
+                    <th>الوزن التقريبي (كغ)</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr><td>S</td><td>88 – 96</td><td>160 – 170</td><td>55 – 65</td></tr>
+                  <tr><td>M</td><td>96 – 104</td><td>165 – 175</td><td>65 – 75</td></tr>
+                  <tr><td>L</td><td>104 – 112</td><td>170 – 180</td><td>75 – 85</td></tr>
+                  <tr><td>XL</td><td>112 – 120</td><td>175 – 185</td><td>85 – 95</td></tr>
+                  <tr><td>2XL</td><td>120 – 128</td><td>180 – 190</td><td>95 – 110</td></tr>
+                  <tr><td>3XL</td><td>128 – 136</td><td>185 – 195</td><td>110 – 125</td></tr>
+                </tbody>
+              </table>
+              <p class="note-small">
+                الأرقام تقريبية. لو أنت بين مقاسين، عادةً خذ الأكبر للراحة.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== Cart & Checkout ===== -->
+      <section id="cart-section" class="section">
+        <div class="container">
+          <h2 class="section-title">إتمام الطلب والدفع عند الاستلام</h2>
+
+          <div class="cart-wrapper">
+            <div id="cart-empty" class="cart-empty">
+              السلة فارغة حالياً. اختَر منتج واضغط "أضف للسلة"، ثم ارجع لهنا لإتمام الطلب.
+            </div>
+
+            <div id="checkout-layout" class="checkout-layout">
+              <div class="checkout-main">
+
+                <div class="cod-warning">
+                  <h4>الدفع عند الاستلام</h4>
+                  <p><strong>الدفع نقدًا عند استلام طلبك.</strong></p>
+                  <ul>
+                    <li>
+                      في حال عدم الرد على شركة التوصيل أو إلغاء الطلب عند محاولة التسليم،
+                      سيتم وضع اسمك في قائمة لدى شركات التوصيل مما يمنعك من طلب الشحن مستقبلاً.
+                    </li>
+                    <li>
+                      تتوفر خدمة المعاينة قبل الاستلام. يجب تسليم المبلغ لشركة الشحن
+                      <strong>قبل استلام الطرد</strong>.
+                    </li>
+                    <li>قبل الاستلام يُرجى تجهيز <strong>المبلغ المحدّد</strong>.</li>
+                    <li>مدة الاستلام المتوقعة من <strong>10 إلى 12 يوم عمل</strong> حسب منطقتك.</li>
+                  </ul>
+                </div>
+
+                <div class="checkout-main-title">معلومات التوصيل</div>
+                <div class="checkout-main-sub">
+                  أدخل بياناتك بدقّة ليتم توصيل الطلب لباب البيت داخل فلسطين، والدفع عند الاستلام.
+                </div>
+
+                <div class="payment-method">
+                  طريقة الدفع: <span>الدفع عند الاستلام (Cash on Delivery)</span>
+                  <div class="note-small">سيتم التواصل معك عبر واتساب/اتصال لتأكيد الطلب قبل الشحن.</div>
+                </div>
+
+                <div class="checkout-grid">
+                  <div class="field">
+                    <label for="name">الاسم الكامل</label>
+                    <input id="name" type="text" placeholder="اكتب اسمك هنا" />
+                  </div>
+                  <div class="field">
+                    <label for="phone">رقم الجوال</label>
+                    <input id="phone" type="tel" placeholder="مثال: 5XXXXXXXX" />
+                  </div>
+                  <div class="field">
+                    <label for="phone-code">مقدمة رقم الواتساب</label>
+                    <select id="phone-code">
+                      <option value="970">+970 (فلسطين)</option>
+                      <option value="972">+972 (إسرائيل)</option>
+                    </select>
+                    <div class="note-small">اختر حسب الدولة المسجّل فيها رقم الواتساب.</div>
+                  </div>
+                  <div class="field">
+                    <label for="city">المدينة / القرية</label>
+                    <input id="city" type="text" placeholder="الخليل، رام الله، القدس، الداخل..." />
+                  </div>
+                  <div class="field">
+                    <label for="region">المنطقة (لسعر التوصيل)</label>
+                    <select id="region" onchange="updateCartUI()">
+                      <option value="">اختر المنطقة</option>
+                      <option value="westbank">الضفة</option>
+                      <option value="jerusalem">القدس</option>
+                      <option value="inside">الداخل</option>
+                    </select>
+                  </div>
+                  <div class="field">
+                    <label for="address">العنوان التفصيلي</label>
+                    <textarea id="address" placeholder="الحي، الشارع، الطابق، أقرب معلم..."></textarea>
+                  </div>
+
+                  <div class="field full">
+                    <label for="notes">ملاحظات على الطلب (اختياري)</label>
+                    <textarea id="notes" placeholder="مثال: اتصل قبل التوصيل، اترك الشحنة عند ...، وقت مناسب للتسليم..."></textarea>
+                    <div class="note-small">هذه الملاحظات ستظهر داخل رسالة الواتساب مع الطلب.</div>
+                  </div>
+
+                  <div class="field full">
+                    <label for="discount-code">كود الخصم (للمستخدمين المسجلين)</label>
+                    <input id="discount-code" type="text" placeholder="مثال: BOOTAK10" oninput="updateCartUI()" />
+                    <div class="note-small">الكود يعمل فقط إذا كنت مسجل دخول. مثال: BOOTAK10 يعطي خصم 10 شيكل.</div>
+                  </div>
+                </div>
+
+                <div class="terms-check">
+                  <input id="cod-terms" type="checkbox" />
+                  <label for="cod-terms">
+                    أوافق على شروط الدفع عند الاستلام المذكورة أعلاه، وأتحمل مسؤولية استلام الشحنة أو التواصل مع شركة التوصيل.
+                  </label>
+                </div>
+
+                <div class="checkout-action">
+                  <button class="btn btn-primary" type="button" onclick="fakeCheckout()">
+                    تأكيد الطلب عبر واتساب
+                  </button>
+                  <div class="note-small">عند الضغط سيتم فتح واتساب برسالة جاهزة فيها تفاصيل طلبك، فقط اضغط إرسال.</div>
+                  <div class="note-small">
+                    <strong>سياسة الإرجاع:</strong>
+                    يمكن طلب تبديل المقاس خلال 3 أيام من الاستلام بشرط أن يكون المنتج غير مستعمل وبحالته الأصلية،
+                    علمًا أن رسوم التوصيل غير مستردة.
+                  </div>
+                </div>
+
+              </div>
+
+              <aside class="checkout-summary">
+                <div class="summary-card">
+                  <div class="summary-title">ملخّص الطلب</div>
+                  <ul id="cart-items" class="cart-items"></ul>
+
+                  <div id="cart-summary" class="cart-summary-block" style="display:none;">
+                    <div class="cart-total">
+                      <span>عدد المنتجات:</span>
+                      <span id="cart-qty">0</span>
+                    </div>
+                    <div class="cart-total">
+                      <span>مجموع قيمة المنتجات:</span>
+                      <span id="cart-total-items">0 شيكل</span>
+                    </div>
+                    <div class="cart-total">
+                      <span>سعر التوصيل:</span>
+                      <span id="cart-shipping">0 شيكل</span>
+                    </div>
+                    <div class="cart-total" id="discount-row" style="display:none;">
+                      <span>قيمة خصم الكوبون:</span>
+                      <span id="cart-discount">0 شيكل</span>
+                    </div>
+                    <div class="cart-total">
+                      <strong>المجموع النهائي:</strong>
+                      <strong id="cart-grand-total">0 شيكل</strong>
+                    </div>
+
+                    <div class="shipping-info">
+                      <div>سعر التوصيل الأساسي: الضفة 20 شيكل – القدس 30 شيكل – الداخل 70 شيكل.</div>
+                      <div class="note-small">
+                        للطلبات من الضفة فوق 300 شيكل: <strong>توصيل مجاني</strong> 🎉
+                        وللقدس والداخل فوق 300 شيكل: <strong>خصم 20 شيكل من التوصيل</strong>.
+                        مدة الاستلام المتوقعة من 10 إلى 12 يوم عمل لجميع المناطق.
+                      </div>
+                    </div>
+
+                    <div id="free-shipping-progress" class="free-ship" style="display:none;">
+                      <div id="free-shipping-text" class="free-ship-text"></div>
+                      <div class="free-ship-bar">
+                        <div id="free-shipping-bar-inner" class="free-ship-bar-inner"></div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </aside>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== Auth ===== -->
+      <section id="auth" class="section section-alt">
+        <div class="container">
+          <h2 class="section-title">حساب المستخدم</h2>
+          <div class="auth-wrapper">
+            <div class="auth-card">
+              <h3>تسجيل مستخدم جديد</h3>
+              <div class="field">
+                <label for="reg-name">الاسم الكامل</label>
+                <input id="reg-name" type="text" placeholder="مثال: حمدي نيروخ" />
+              </div>
+              <div class="field">
+                <label for="reg-email">البريد الإلكتروني</label>
+                <input id="reg-email" type="email" placeholder="example@mail.com" />
+              </div>
+              <div class="field">
+                <label for="reg-password">كلمة المرور</label>
+                <input id="reg-password" type="password" placeholder="على الأقل 6 أحرف" />
+              </div>
+              <div class="field">
+                <label for="reg-password-confirm">تأكيد كلمة المرور</label>
+                <input id="reg-password-confirm" type="password" placeholder="أعد كتابة كلمة المرور" />
+              </div>
+              <button class="btn btn-primary" type="button" onclick="registerUser()">تسجيل جديد</button>
+              <div class="auth-note">
+                هذا النموذج تجريبي ويخزن البيانات على المتصفح فقط (localStorage). للسيرفر الحقيقي بدنا Backend.
+              </div>
+            </div>
+
+            <div class="auth-card">
+              <h3>تسجيل الدخول</h3>
+              <div class="field">
+                <label for="login-email">البريد الإلكتروني</label>
+                <input id="login-email" type="email" placeholder="example@mail.com" />
+              </div>
+              <div class="field">
+                <label for="login-password">كلمة المرور</label>
+                <input id="login-password" type="password" placeholder="كلمة المرور" />
+              </div>
+              <button class="btn btn-primary" type="button" onclick="loginUser()">تسجيل الدخول</button>
+              <div class="auth-note">في حال نسيت كلمة المرور، حاليًا التعامل يدوي عبر الواتساب.</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== Orders ===== -->
+      <section id="orders" class="section">
+        <div class="container">
+          <h2 class="section-title">طلباتي</h2>
+          <p class="note-small" style="margin-bottom:1rem;">
+            هنا تظهر الطلبات التي أرسلتها من نفس الحساب (نفس الإيميل) على هذا الجهاز.
+          </p>
+          <div id="orders-empty" class="cart-empty">
+            لا يوجد طلبات محفوظة لهذا الحساب حتى الآن.
+          </div>
+          <div id="orders-list" class="grid"></div>
+        </div>
+      </section>
+
+      <!-- ===== Reviews ===== -->
+      <section id="reviews" class="section section-alt">
+        <div class="container">
+          <h2 class="section-title">آراء العملاء</h2>
+          <div class="reviews-grid">
+            <div class="review-card">
+              <div class="review-header">
+                <div class="review-name">محمود - الخليل</div>
+                <div class="stars">★★★★★</div>
+              </div>
+              <div class="review-meta">حذاء زيتي - مقاس 43</div>
+              <div class="review-text">
+                الحذاء طلع أخف مما توقعت، بلبسو للدوام من الصبح للمسا بدون ما أحس بتعب.
+                الطلب وصل خلال 10 أيام تقريبًا، وكل شيء كان مرتب.
+              </div>
+            </div>
+
+            <div class="review-card">
+              <div class="review-header">
+                <div class="review-name">أحمد - رام الله</div>
+                <div class="stars">★★★★★</div>
+              </div>
+              <div class="review-meta">حذاء أبيض - مقاس 42</div>
+              <div class="review-text">
+                مناسب للطلعات والسفر، خصوصًا إنه قماشي ومهوّى. المقاس طلع مضبوط،
+                واستلمت الطلب خلال المدة المتفق عليها (بين 10 و12 يوم).
+              </div>
+            </div>
+
+            <div class="review-card">
+              <div class="review-header">
+                <div class="review-name">يوسف - الناصرة</div>
+                <div class="stars">★★★★☆</div>
+              </div>
+              <div class="review-meta">حذاء أزرق - مقاس 45</div>
+              <div class="review-text">
+                الجودة ممتازة بالنسبة للسعر. التوصيل أخذ حوالي 11 يوم،
+                بس كان في تواصل مستمر لحد ما وصلت الشحنة.
+              </div>
+            </div>
+          </div>
+          <p class="note-small" style="margin-top:1rem;">هذه الآراء أمثلة فقط.</p>
+        </div>
+      </section>
+
+      <!-- ===== FAQ ===== -->
+      <section id="faq" class="section">
+        <div class="container">
+          <h2 class="section-title">الأسئلة المتكررة</h2>
+          <div class="faq-list">
+            <div class="faq-item">
+              <div class="faq-question">كم يستغرق وقت التوصيل؟</div>
+              <div class="faq-answer">عادةً مدة الاستلام المتوقعة لجميع المناطق تكون من 10 إلى 12 يوم عمل.</div>
+            </div>
+
+            <div class="faq-item">
+              <div class="faq-question">كيف طريقة الدفع؟</div>
+              <div class="faq-answer">الدفع يكون عند الاستلام (Cash on Delivery).</div>
+            </div>
+
+            <div class="faq-item">
+              <div class="faq-question">هل أقدر أبدّل المقاس إذا ما زبط؟</div>
+              <div class="faq-answer">نعم، يمكن طلب تبديل المقاس خلال 3 أيام من الاستلام بشرط أن يكون المنتج غير مستعمل.</div>
+            </div>
+
+            <div class="faq-item">
+              <div class="faq-question">هل يوجد معاينة قبل الاستلام؟</div>
+              <div class="faq-answer">نعم، تتوفر خدمة المعاينة قبل الاستلام، لكن يجب تسليم المبلغ قبل استلام الطرد.</div>
+            </div>
+
+            <div class="faq-item">
+              <div class="faq-question">كيف أتابع حالة طلبي؟</div>
+              <div class="faq-answer">بعد إرسال الطلب عبر واتساب، سيتم تزويدك بتفاصيل الشحنة عند توفرها.</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== Why Bootak ===== -->
+      <section id="why" class="section section-alt">
+        <div class="container">
+          <h2 class="section-title">ليش تختار Bootak؟</h2>
+          <div class="why-grid">
+            <div class="why-item">
+              <div class="why-label">راحة ونعل مريح</div>
+              <div class="why-desc">نعل مرن وخفيف مناسب للدوام الطويل والمشي الكثير.</div>
+            </div>
+            <div class="why-item">
+              <div class="why-label">خامة قماش مهوّاة</div>
+              <div class="why-desc">تهوية عالية تمنع التعرق وتخلي القدم مرتاحة طول اليوم.</div>
+            </div>
+            <div class="why-item">
+              <div class="why-label">مقاسات 40 – 47</div>
+              <div class="why-desc">نوفر مقاسات واسعة تناسب أغلب الشباب والرجال.</div>
+            </div>
+            <div class="why-item">
+              <div class="why-label">منتجات مكملة</div>
+              <div class="why-desc">بوابيج/شباشب + بوكسرات + شورطات سباحة + بكجات + إكسسوارات.</div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ===== Add-to-cart Popup ===== -->
+    <div id="cart-popup" class="cart-popup">
+      <div class="cart-popup-inner">
+        <div class="cart-popup-text">تم إضافة المنتج للسلة ✅</div>
+        <div id="cart-popup-progress" class="cart-popup-progress">
+          <div id="cart-popup-progress-text" class="cart-popup-progress-text"></div>
+          <div class="cart-popup-progress-bar">
+            <div id="cart-popup-progress-bar-inner" class="cart-popup-progress-bar-inner"></div>
+          </div>
+        </div>
+        <div class="cart-popup-actions">
+          <button type="button" class="btn btn-primary btn-sm" onclick="scrollToCart(); closeCartPopup();">عرض السلة</button>
+          <button type="button" class="btn btn-ghost btn-sm" onclick="closeCartPopup()">متابعة التسوق</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== Product Modal ===== -->
+    <div id="product-modal-overlay" class="product-modal-overlay" onclick="closeProductModal()">
+      <div class="product-modal" onclick="event.stopPropagation()">
+        <div class="product-modal-header">
+          <div id="product-modal-title" class="product-modal-title">تفاصيل المنتج</div>
+          <button class="product-modal-close" type="button" onclick="closeProductModal()">×</button>
+        </div>
+        <div class="product-modal-body">
+          <div>
+            <div id="product-modal-main-img" class="product-modal-main-img"></div>
+            <div id="product-modal-thumbs" class="product-modal-thumbs"></div>
+          </div>
+          <div class="product-modal-right">
+            <div id="product-modal-price" class="product-modal-price"></div>
+            <div id="product-modal-desc" class="product-modal-desc"></div>
+            <div id="product-modal-extra" class="product-modal-extra"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== Footer ===== -->
+    <footer>
+      <div class="container">
+        <div class="footer-top">
+          <div>Bootak – أحذية وملابس رجالية</div>
+          <div class="footer-links">
+            <a href="#hero">الرئيسية</a>
+            <a href="#products">الأحذية</a>
+            <a href="#packages">البكجات</a>
+            <a href="#slippers">بوابيج/شباشب</a>
+            <a href="#boxers">البوكسرات</a>
+            <a href="#swim-shorts">شورطات سباحة</a>
+            <a href="#accessories">إكسسوارات</a>
+            <a href="#cart-section">الدفع</a>
+            <a href="#auth">حسابي</a>
+            <a href="#orders">طلباتي</a>
+            <a href="#reviews">الآراء</a>
+            <a href="#faq">الأسئلة المتكررة</a>
+          </div>
+        </div>
+        <div>
+          مدة الاستلام المتوقعة من 10 – 12 يوم عمل. Bootak © <span id="footer-year"></span>.
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- ===== Scripts ===== -->
+  <script>
+    // ===== منتجات الأحذية =====
+    const SHOES = [
+      { id:"boot-white", name:"حذاء قماشي – أبيض مع جلد بني", price:180, type:"shoe", color:"أبيض",
+        images:["boot-white.jpg","boot-white.jpg"], description:"حذاء قماشي مهوّى بلون أبيض مع تفاصيل جلد بني، مناسب للدوام والطلعات.", sizes:[40,41,42,43,44,45,46,47] },
+      { id:"boot-beige", name:"حذاء قماشي – بيج", price:180, type:"shoe", color:"بيج",
+        images:["boot-beige.jpg","boot-beige.jpg"], description:"لون بيج محايد يناسب الجينز والقماش، نعل مريح وخفيف.", sizes:[40,41,42,43,44,45,46] },
+      { id:"boot-blue", name:"حذاء قماشي – أزرق", price:180, type:"shoe", color:"أزرق",
+        images:["boot-blue.jpg","boot-blue.jpg"], description:"لون أزرق شبابي، مناسب للطلعات اليومية والسفر.", sizes:[40,41,42,43,44,45,46,47] },
+      { id:"boot-gray", name:"حذاء قماشي – سكني", price:180, type:"shoe", color:"سكني",
+        images:["boot-gray.jpg","boot-gray.jpg"], description:"لون سكني أنيق، يلبق تقريبًا مع كل الألوان.", sizes:[40,41,42,43,44,45,46] },
+      { id:"boot-khaki", name:"حذاء قماشي – كاكي", price:180, type:"shoe", color:"كاكي",
+        images:["boot-khaki.jpg","boot-khaki.jpg"], description:"لون كاكي هادي، مناسب للستايل الكاجوال اليومي.", sizes:[40,41,42,43,44,45] },
+      { id:"boot-olive", name:"حذاء قماشي – زيتي", price:180, type:"shoe", color:"زيتي",
+        images:["boot-olive.jpg","boot-olive.jpg"], description:"لون زيتي عصري، بيعطي طلة مختلفة ومرتبة.", sizes:[40,41,42,43,44,45,46] }
+    ];
+
+    // ===== بكجات =====
+    const PACKAGES = [
+      { id:"pkg-basic", name:"بكج أساسي – حذاء + جاكيت خفيف + لفحة", price:380, oldPrice:430, type:"package",
+        images:["boot-beige.jpg","boot-gray.jpg"],
+        description:"بكج مرتب للشباب: حذاء قماشي + جاكيت خفيف + لفحة. بتحدد المقاس واللون من نفس الكرت.",
+        options:{ shoeSizes:[40,41,42,43,44,45,46], jacketSizes:["M","L","XL","2XL"], scarfStyles:["سادة","مقلم","كاروهات"] } },
+      { id:"pkg-plus", name:"بكج Plus – حذاء + جاكيت مبطن + لفحة", price:430, oldPrice:480, type:"package",
+        images:["boot-blue.jpg","boot-khaki.jpg"],
+        description:"بكج شتوي أكثر: جاكيت مبطن + حذاء من اختيارك + لفحة سميكة.",
+        options:{ shoeSizes:[40,41,42,43,44,45], jacketSizes:["L","XL","2XL","3XL"], scarfStyles:["سادة","مقلم"] } },
+      { id:"pkg-sport", name:"بكج Sport – حذاء + تريننج + كاب", price:410, oldPrice:460, type:"package",
+        images:["boot-olive.jpg","boot-gray.jpg"],
+        description:"بكج رياضي: حذاء + تريننج رياضي + كاب، مناسب للنادي والطلعات السريعة.",
+        options:{ shoeSizes:[40,41,42,43,44], jacketSizes:["M","L","XL"], scarfStyles:["كاب أسود","كاب أبيض"] } }
+    ];
+
+    // ===== بوابيج وشباشب =====
+    const SLIPPERS = [
+      { id:"slip-basic", name:"شبشب رجالي – أساسي", price:60, type:"slipper", sizeRange:"40 – 46",
+        images:["slipper-1.jpg","slipper-1.jpg"],
+        description:"شبشب مريح للبيت والطلعة السريعة. (صورة تجريبية لحد ما تبعت الصور الحقيقية)." },
+      { id:"slip-premium", name:"بوبجي رجالي – Premium", price:80, type:"slipper", sizeRange:"40 – 47",
+        images:["slipper-2.jpg","slipper-2.jpg"],
+        description:"بوبجي مريح وخفيف، مناسب للبيت والمشاوير. (صورة تجريبية)." },
+      { id:"slip-sport", name:"شبشب رياضي – Sport", price:75, type:"slipper", sizeRange:"41 – 47",
+        images:["slipper-3.jpg","slipper-3.jpg"],
+        description:"ستايل رياضي، مريح للمشي الخفيف. (صورة تجريبية)." }
+    ];
+
+    // ===== بوكسرات =====
+    const BOXERS = [
+      { id:"boxer-gray-single", name:"بوكسر قماشي رمادي – قطعة واحدة", price:35, type:"boxer", sizeRange:"S – 3XL",
+        images:["boxer-gray.jpg","boxer-gray.jpg"], description:"بوكسر قماشي رمادي، مريح ومناسب للاستخدام اليومي." },
+      { id:"boxer-gray-3pack", name:"بوكسر رمادي – 3 قطع", price:95, type:"boxer", sizeRange:"S – 3XL",
+        images:["boxer-gray.jpg","boxer-gray.jpg"], description:"عرض 3 بوكسرات بالسعر الموفّر." },
+      { id:"boxer-gray-5pack", name:"بوكسر رمادي – 5 قطع", price:150, type:"boxer", sizeRange:"S – 3XL",
+        images:["boxer-gray.jpg","boxer-gray.jpg"], description:"بكج 5 بوكسرات لراحة أسبوع كامل." }
+    ];
+
+    // ===== شورطات سباحة =====
+    const SWIM_SHORTS = [
+      { id:"swim-basic", name:"شورت سباحة – أساسي", price:70, type:"swim", sizeRange:"M – 2XL",
+        images:["boxer-gray.jpg","boxer-gray.jpg"], description:"شورت سباحة خفيف، ينشف بسرعة. الصورة مؤقتة." },
+      { id:"swim-print", name:"شورت سباحة – طبعة خفيفة", price:80, type:"swim", sizeRange:"M – 3XL",
+        images:["boxer-gray.jpg","boxer-gray.jpg"], description:"شورت سباحة بطبعة خفيفة، مطاط خصر مريح." },
+      { id:"swim-plus", name:"شورت سباحة – PLUS (بطانة داخلية)", price:90, type:"swim", sizeRange:"L – 3XL",
+        images:["boxer-gray.jpg","boxer-gray.jpg"], description:"نسخة Plus ببطانة داخلية مريحة." }
+    ];
+
+    // تجميع كل المنتجات
+    const ALL_PRODUCTS_MAP = {};
+    [...SHOES, ...PACKAGES, ...SLIPPERS, ...BOXERS, ...SWIM_SHORTS].forEach(p => { ALL_PRODUCTS_MAP[p.id] = p; });
+
+    // ===== Cart =====
+    let cart = [];
+
+    // ===== Users & Orders (localStorage) =====
+    const LS_USERS_KEY = "bootak_users";
+    const LS_CURRENT_USER_KEY = "bootak_current_user";
+    const LS_ORDERS_KEY = "bootak_orders";
+
+    function getUsers() { const raw = localStorage.getItem(LS_USERS_KEY); return raw ? JSON.parse(raw) : {}; }
+    function saveUsers(users) { localStorage.setItem(LS_USERS_KEY, JSON.stringify(users)); }
+    function getCurrentUser() { const raw = localStorage.getItem(LS_CURRENT_USER_KEY); return raw ? JSON.parse(raw) : null; }
+    function setCurrentUser(user) {
+      if (user) localStorage.setItem(LS_CURRENT_USER_KEY, JSON.stringify(user));
+      else localStorage.removeItem(LS_CURRENT_USER_KEY);
+      updateGreetingUI(); loadOrdersUI(); updateCartUI();
+    }
+    function getOrders() { const raw = localStorage.getItem(LS_ORDERS_KEY); return raw ? JSON.parse(raw) : []; }
+    function saveOrders(orders) { localStorage.setItem(LS_ORDERS_KEY, JSON.stringify(orders)); }
+
+    // ===== Render Helpers =====
+    function renderProductsGrid() {
+      const grid = document.getElementById("products-grid");
+      grid.innerHTML = "";
+      SHOES.forEach(p => {
+        const sizeOptions = p.sizes.map(size => `<option value="${size}">${size}</option>`).join("");
+        grid.innerHTML += `
+          <div class="product-card">
+            <div class="product-card-image-wrapper" onclick="openProductModal('${p.id}')">
+              <img src="${p.images[0]}" alt="${p.name}" loading="lazy" />
+            </div>
+            <div class="product-body">
+              <div class="product-title">${p.name}</div>
+              <div class="product-meta-top">لون: ${p.color} – متوفر بالمقاسات ${p.sizes[0]} – ${p.sizes[p.sizes.length-1]}</div>
+              <select id="size-${p.id}" class="size-select">
+                <option value="">اختَر المقاس</option>
+                ${sizeOptions}
+              </select>
+              <div class="product-meta-bottom">
+                <div><span class="product-price">${p.price} شيكل</span></div>
+                <button class="btn btn-primary" type="button" onclick="addToCart('${p.id}')">أضف للسلة</button>
+              </div>
+              <div class="color-label">
+                <button class="btn btn-ghost" type="button" onclick="openProductModal('${p.id}')">تفاصيل المنتج / صور إضافية</button>
+              </div>
+            </div>
+          </div>
+        `;
+      });
+    }
+
+    function renderPackagesGrid() {
+      const grid = document.getElementById("packages-grid");
+      grid.innerHTML = "";
+      PACKAGES.forEach(p => {
+        const shoeSizeOptions = p.options.shoeSizes.map(s => `<option value="${s}">${s}</option>`).join("");
+        const jacketSizeOptions = p.options.jacketSizes.map(s => `<option value="${s}">${s}</option>`).join("");
+        const scarfOptions = p.options.scarfStyles.map(s => `<option value="${s}">${s}</option>`).join("");
+
+        grid.innerHTML += `
+          <div class="product-card">
+            <div class="product-card-image-wrapper" onclick="openProductModal('${p.id}')">
+              <img src="${p.images[0]}" alt="${p.name}" loading="lazy" />
+            </div>
+            <div class="product-body">
+              <div class="product-title">${p.name}</div>
+              <div class="product-meta-top">${p.description}</div>
+
+              <select id="pkg-shoe-${p.id}" class="size-select">
+                <option value="">مقاس الحذاء</option>${shoeSizeOptions}
+              </select>
+              <select id="pkg-jacket-${p.id}" class="size-select">
+                <option value="">مقاس الجاكيت / التريننج</option>${jacketSizeOptions}
+              </select>
+              <select id="pkg-scarf-${p.id}" class="size-select">
+                <option value="">ستايل اللفحة / الكاب</option>${scarfOptions}
+              </select>
+
+              <div class="product-meta-bottom">
+                <div>
+                  <span class="product-price">${p.price} شيكل</span>
+                  <span class="product-old-price">${p.oldPrice} شيكل</span>
+                </div>
+                <button class="btn btn-primary" type="button" onclick="addToCart('${p.id}')">أضف للسلة</button>
+              </div>
+            </div>
+          </div>
+        `;
+      });
+    }
+
+    function renderSlippersGrid() {
+      const grid = document.getElementById("slippers-grid");
+      grid.innerHTML = "";
+      SLIPPERS.forEach(p => {
+        grid.innerHTML += `
+          <div class="product-card">
+            <div class="product-card-image-wrapper" onclick="openProductModal('${p.id}')">
+              <img src="${p.images[0]}" alt="${p.name}" loading="lazy" />
+            </div>
+            <div class="product-body">
+              <div class="product-title">${p.name}</div>
+              <div class="product-meta-top">نطاق المقاس: ${p.sizeRange}</div>
+              <select id="size-${p.id}" class="size-select">
+                <option value="">اختَر المقاس</option>
+                <option value="40">40</option><option value="41">41</option><option value="42">42</option>
+                <option value="43">43</option><option value="44">44</option><option value="45">45</option>
+                <option value="46">46</option><option value="47">47</option>
+              </select>
+              <div class="product-meta-bottom">
+                <div><span class="product-price">${p.price} شيكل</span></div>
+                <button class="btn btn-primary" type="button" onclick="addToCart('${p.id}')">أضف للسلة</button>
+              </div>
+              <div class="color-label">
+                <button class="btn btn-ghost" type="button" onclick="openProductModal('${p.id}')">تفاصيل المنتج / صور إضافية</button>
+              </div>
+            </div>
+          </div>
+        `;
+      });
+    }
+
+    function renderBoxersGrid() {
+      const grid = document.getElementById("boxers-grid");
+      grid.innerHTML = "";
+      BOXERS.forEach(p => {
+        grid.innerHTML += `
+          <div class="product-card">
+            <div class="product-card-image-wrapper" onclick="openProductModal('${p.id}')">
+              <img src="${p.images[0]}" alt="${p.name}" loading="lazy" />
+            </div>
+            <div class="product-body">
+              <div class="product-title">${p.name}</div>
+              <div class="product-meta-top">نطاق المقاس: ${p.sizeRange}</div>
+              <select id="size-${p.id}" class="size-select">
+                <option value="">اختَر المقاس</option>
+                <option value="S">S</option><option value="M">M</option><option value="L">L</option>
+                <option value="XL">XL</option><option value="2XL">2XL</option><option value="3XL">3XL</option>
+              </select>
+              <div class="product-meta-bottom">
+                <div><span class="product-price">${p.price} شيكل</span></div>
+                <button class="btn btn-primary" type="button" onclick="addToCart('${p.id}')">أضف للسلة</button>
+              </div>
+              <div class="color-label">
+                <button class="btn btn-ghost" type="button" onclick="openProductModal('${p.id}')">تفاصيل المنتج / صور إضافية</button>
+              </div>
+            </div>
+          </div>
+        `;
+      });
+    }
+
+    function renderSwimGrid() {
+      const grid = document.getElementById("swim-grid");
+      grid.innerHTML = "";
+      SWIM_SHORTS.forEach(p => {
+        grid.innerHTML += `
+          <div class="product-card">
+            <div class="product-card-image-wrapper" onclick="openProductModal('${p.id}')">
+              <img src="${p.images[0]}" alt="${p.name}" loading="lazy" />
+            </div>
+            <div class="product-body">
+              <div class="product-title">${p.name}</div>
+              <div class="product-meta-top">نطاق المقاس: ${p.sizeRange}</div>
+              <select id="size-${p.id}" class="size-select">
+                <option value="">اختَر المقاس</option>
+                <option value="M">M</option><option value="L">L</option><option value="XL">XL</option>
+                <option value="2XL">2XL</option><option value="3XL">3XL</option>
+              </select>
+              <div class="product-meta-bottom">
+                <div><span class="product-price">${p.price} شيكل</span></div>
+                <button class="btn btn-primary" type="button" onclick="addToCart('${p.id}')">أضف للسلة</button>
+              </div>
+              <div class="color-label">
+                <button class="btn btn-ghost" type="button" onclick="openProductModal('${p.id}')">تفاصيل المنتج / صور إضافية</button>
+              </div>
+            </div>
+          </div>
+        `;
+      });
+    }
+
+    // ===== Add-to-cart Popup =====
+    let cartPopupTimeout = null;
+
+    function updateCartPopupProgress(itemsTotal, region) {
+      const textEl = document.getElementById("cart-popup-progress-text");
+      const barInner = document.getElementById("cart-popup-progress-bar-inner");
+      if (!textEl || !barInner) return;
+
+      const threshold = 300;
+      if (itemsTotal <= 0) {
+        textEl.textContent = "سلتك فارغة، ابدأ بإضافة المنتجات.";
+        barInner.style.width = "0%";
+        return;
+      }
+
+      const progress = Math.min(100, (itemsTotal / threshold) * 100);
+      barInner.style.width = progress + "%";
+
+      const diff = Math.max(0, threshold - itemsTotal);
+      let msg = "";
+
+      if (itemsTotal >= threshold) {
+        if (region === "westbank") msg = "مبروك! وصلت لـ 300 شيكل – التوصيل داخل الضفة مجاني 🎉";
+        else if (region === "jerusalem" || region === "inside") msg = "مبروك! وصلت لـ 300 شيكل – حصلت على خصم 20 شيكل من التوصيل 🎉";
+        else msg = "مبروك! سلة مشترياتك فوق 300 شيكل، اختر المنطقة للاستفادة من التوصيل المجاني أو الخصم.";
+      } else {
+        if (region === "westbank") msg = `ضايل ${diff} شيكل لتحصل على توصيل مجاني داخل الضفة.`;
+        else if (region === "jerusalem" || region === "inside") msg = `ضايل ${diff} شيكل لتحصل على خصم 20 شيكل من التوصيل.`;
+        else msg = `ضايل ${diff} شيكل لتوصل لـ 300 شيكل وتستفيد من التوصيل المجاني أو خصم التوصيل.`;
+      }
+
+      textEl.textContent = msg;
+    }
+
+    function showCartPopup() {
+      const popup = document.getElementById("cart-popup");
+      if (!popup) return;
+
+      const itemsTotal = cart.reduce((sum, item) => sum + item.price, 0);
+      const regionEl = document.getElementById("region");
+      const region = regionEl ? regionEl.value : "";
+      updateCartPopupProgress(itemsTotal, region);
+
+      popup.classList.add("open");
+      if (cartPopupTimeout) clearTimeout(cartPopupTimeout);
+      cartPopupTimeout = setTimeout(() => popup.classList.remove("open"), 5000);
+    }
+
+    function closeCartPopup() {
+      const popup = document.getElementById("cart-popup");
+      if (!popup) return;
+      popup.classList.remove("open");
+      if (cartPopupTimeout) { clearTimeout(cartPopupTimeout); cartPopupTimeout = null; }
+    }
+
+    // ===== Cart Functions =====
+    function addToCart(productId) {
+      const product = ALL_PRODUCTS_MAP[productId];
+      if (!product) return;
+
+      let size = "";
+      let extra = "";
+
+      if (product.type === "shoe" || product.type === "boxer" || product.type === "swim" || product.type === "slipper") {
+        const sizeSelect = document.getElementById(`size-${product.id}`);
+        if (sizeSelect) size = sizeSelect.value;
+      } else if (product.type === "package") {
+        const shoeSel = document.getElementById(`pkg-shoe-${product.id}`);
+        const jacketSel = document.getElementById(`pkg-jacket-${product.id}`);
+        const scarfSel = document.getElementById(`pkg-scarf-${product.id}`);
+        const shoeSize = shoeSel ? shoeSel.value : "";
+        const jacketSize = jacketSel ? jacketSel.value : "";
+        const scarf = scarfSel ? scarfSel.value : "";
+        extra = `حذاء: ${shoeSize || "-"}, جاكيت/تريننج: ${jacketSize || "-"}, لفحة/كاب: ${scarf || "-"}`;
+      }
+
+      if ((product.type === "shoe" || product.type === "boxer" || product.type === "swim" || product.type === "slipper") && !size) {
+        alert("رجاءً اختر المقاس قبل الإضافة للسلة.");
+        return;
+      }
+
+      cart.push({
+        id: product.id,
+        name: product.name,
+        price: product.price,
+        type: product.type,
+        size: size || null,
+        extra: extra || null
+      });
+
+      updateCartUI();
+      showCartPopup();
+    }
+
+    function removeFromCart(index) {
+      cart.splice(index, 1);
+      updateCartUI();
+    }
+
+    function calculateShipping(itemsTotal, region) {
+      let base = 0;
+      if (region === "westbank") base = 20;
+      else if (region === "jerusalem") base = 30;
+      else if (region === "inside") base = 70;
+      else return 0;
+
+      if (itemsTotal >= 300) {
+        if (region === "westbank") return 0;
+        return Math.max(0, base - 20);
+      }
+      return base;
+    }
+
+    function updateCartUI() {
+      const cartCount = document.getElementById("cart-count");
+      cartCount.textContent = cart.length;
+
+      const emptyEl = document.getElementById("cart-empty");
+      const layoutEl = document.getElementById("checkout-layout");
+      const itemsEl = document.getElementById("cart-items");
+      const summaryBlock = document.getElementById("cart-summary");
+
+      if (cart.length === 0) {
+        emptyEl.style.display = "block";
+        layoutEl.style.display = "none";
+        return;
+      }
+
+      emptyEl.style.display = "none";
+      layoutEl.style.display = "grid";
+
+      itemsEl.innerHTML = "";
+      cart.forEach((item, idx) => {
+        itemsEl.innerHTML += `
+          <li class="cart-item">
+            <div class="cart-item-main">
+              <div class="cart-item-name">${item.name}</div>
+              <div class="cart-item-meta">
+                ${item.size ? "المقاس: " + item.size + " – " : ""}
+                ${item.extra ? item.extra + " – " : ""}
+                النوع: ${translateType(item.type)}
+              </div>
+            </div>
+            <div>${item.price} شيكل</div>
+            <div class="cart-item-remove" onclick="removeFromCart(${idx})">حذف</div>
+          </li>
+        `;
+      });
+
+      const itemsTotal = cart.reduce((sum, item) => sum + item.price, 0);
+      const qty = cart.length;
+      const region = document.getElementById("region").value;
+
+      const currentUser = getCurrentUser();
+      const discountCode = (document.getElementById("discount-code").value || "").trim().toUpperCase();
+      let discountAmount = 0;
+      if (currentUser && discountCode === "BOOTAK10" && itemsTotal >= 150) discountAmount = 10;
+
+      const shipping = calculateShipping(itemsTotal, region);
+      const grandTotal = itemsTotal + shipping - discountAmount;
+
+      document.getElementById("cart-qty").textContent = qty;
+      document.getElementById("cart-total-items").textContent = itemsTotal + " شيكل";
+      document.getElementById("cart-shipping").textContent = shipping + " شيكل";
+      document.getElementById("cart-grand-total").textContent = grandTotal + " شيكل";
+
+      const discountRow = document.getElementById("discount-row");
+      if (discountAmount > 0) {
+        discountRow.style.display = "flex";
+        document.getElementById("cart-discount").textContent = discountAmount + " شيكل";
+      } else {
+        discountRow.style.display = "none";
+      }
+
+      summaryBlock.style.display = "block";
+      updateFreeShippingProgress(itemsTotal, region);
+    }
+
+    function translateType(type) {
+      if (type === "shoe") return "حذاء";
+      if (type === "package") return "بكج";
+      if (type === "slipper") return "شبشب/بوبجي";
+      if (type === "boxer") return "بوكسر";
+      if (type === "swim") return "شورت سباحة";
+      return type;
+    }
+
+    function updateFreeShippingProgress(itemsTotal, region) {
+      const progressWrapper = document.getElementById("free-shipping-progress");
+      const textEl = document.getElementById("free-shipping-text");
+      const barInner = document.getElementById("free-shipping-bar-inner");
+      if (!progressWrapper || !textEl || !barInner) return;
+
+      if (itemsTotal <= 0) { progressWrapper.style.display = "none"; return; }
+
+      const threshold = 300;
+      const progress = Math.min(100, (itemsTotal / threshold) * 100);
+      barInner.style.width = progress + "%";
+
+      let text = "";
+      if (itemsTotal >= threshold) {
+        if (region === "westbank") text = "مبروك! وصلت لـ 300 شيكل وأكثر – التوصيل داخل الضفة مجاني 🎉";
+        else if (region === "jerusalem" || region === "inside") text = "مبروك! وصلت لـ 300 شيكل وأكثر – حصلت على خصم 20 شيكل من التوصيل 🎉";
+        else text = "مبروك! سلة مشترياتك فوق 300 شيكل. اختر المنطقة للاستفادة من التوصيل المجاني أو خصم التوصيل.";
+      } else {
+        const diff = threshold - itemsTotal;
+        if (region === "westbank") text = `أضف منتجات بقيمة ${diff} شيكل لتحصل على توصيل مجاني داخل الضفة.`;
+        else if (region === "jerusalem" || region === "inside") text = `أضف منتجات بقيمة ${diff} شيكل لتحصل على خصم 20 شيكل من التوصيل.`;
+        else text = `أضف منتجات بقيمة ${diff} شيكل لتصل إلى 300 شيكل وتستفيد من التوصيل المجاني أو خصم التوصيل.`;
+      }
+
+      textEl.textContent = text;
+      progressWrapper.style.display = "block";
+    }
+
+    // ===== Product Modal =====
+    let currentModalProductId = null;
+
+    function openProductModal(productId) {
+      const product = ALL_PRODUCTS_MAP[productId];
+      if (!product) return;
+      currentModalProductId = productId;
+
+      const overlay = document.getElementById("product-modal-overlay");
+      const titleEl = document.getElementById("product-modal-title");
+      const mainImgEl = document.getElementById("product-modal-main-img");
+      const thumbsEl = document.getElementById("product-modal-thumbs");
+      const priceEl = document.getElementById("product-modal-price");
+      const descEl = document.getElementById("product-modal-desc");
+      const extraEl = document.getElementById("product-modal-extra");
+
+      titleEl.textContent = product.name;
+      priceEl.textContent = product.price + " شيكل";
+      descEl.textContent = product.description || "";
+
+      mainImgEl.innerHTML = `<img src="${product.images[0]}" alt="${product.name}" loading="lazy" />`;
+
+      thumbsEl.innerHTML = "";
+      product.images.forEach((src, index) => {
+        thumbsEl.innerHTML += `
+          <div class="product-modal-thumb ${index === 0 ? "active" : ""}" onclick="changeModalImage('${product.id}', ${index})">
+            <img src="${src}" alt="${product.name} ${index+1}" loading="lazy" />
+          </div>
+        `;
+      });
+
+      extraEl.innerHTML = "";
+      if (product.type === "shoe") {
+        extraEl.innerHTML = `<div class="note-small">متوفر بالمقاسات ${product.sizes[0]} – ${product.sizes[product.sizes.length - 1]}، مدة الاستلام من 10 إلى 12 يوم عمل.</div>`;
+      } else if (product.type === "slipper") {
+        extraEl.innerHTML = `<div class="note-small">نطاق المقاس: ${product.sizeRange}. مدة الاستلام من 10 إلى 12 يوم عمل.</div>`;
+      } else if (product.type === "boxer") {
+        extraEl.innerHTML = `<div class="note-small">نطاق المقاس: ${product.sizeRange}. ينصح باختيار المقاس الأكبر إذا كنت بين مقاسين.</div>`;
+      } else if (product.type === "swim") {
+        extraEl.innerHTML = `<div class="note-small">شورت سباحة سريع الجفاف. الصور الحالية مؤقتة، يمكن تغييرها لاحقًا.</div>`;
+      } else if (product.type === "package") {
+        extraEl.innerHTML = `<div class="note-small">تقدر تحدد مقاس الحذاء والجاكيت واللفحة من كرت البكج نفسه قبل الإضافة للسلة.</div>`;
+      }
+
+      overlay.classList.add("open");
+    }
+
+    function closeProductModal() {
+      document.getElementById("product-modal-overlay").classList.remove("open");
+      currentModalProductId = null;
+    }
+
+    function changeModalImage(productId, index) {
+      const product = ALL_PRODUCTS_MAP[productId];
+      if (!product) return;
+      const mainImgEl = document.getElementById("product-modal-main-img");
+      const thumbsEl = document.getElementById("product-modal-thumbs");
+
+      mainImgEl.innerHTML = `<img src="${product.images[index]}" alt="${product.name}" loading="lazy" />`;
+
+      const thumbDivs = thumbsEl.querySelectorAll(".product-modal-thumb");
+      thumbDivs.forEach((el, i) => {
+        if (i === index) el.classList.add("active");
+        else el.classList.remove("active");
+      });
+    }
+
+    // ===== Auth =====
+    function registerUser() {
+      const name = document.getElementById("reg-name").value.trim();
+      const email = document.getElementById("reg-email").value.trim().toLowerCase();
+      const pass = document.getElementById("reg-password").value;
+      const pass2 = document.getElementById("reg-password-confirm").value;
+
+      if (!name || !email || !pass || !pass2) { alert("رجاءً املأ جميع حقول التسجيل."); return; }
+      if (pass.length < 6) { alert("كلمة المرور يجب أن تكون 6 أحرف على الأقل."); return; }
+      if (pass !== pass2) { alert("تأكيد كلمة المرور غير مطابق."); return; }
+
+      const users = getUsers();
+      if (users[email]) { alert("يوجد حساب مسجل بهذا البريد مسبقًا."); return; }
+
+      users[email] = { name, email, password: pass };
+      saveUsers(users);
+      setCurrentUser({ name, email });
+      alert("تم التسجيل بنجاح، وتم تسجيل الدخول تلقائيًا.");
+    }
+
+    function loginUser() {
+      const email = document.getElementById("login-email").value.trim().toLowerCase();
+      const pass = document.getElementById("login-password").value;
+
+      if (!email || !pass) { alert("رجاءً أدخل البريد وكلمة المرور."); return; }
+
+      const users = getUsers();
+      const user = users[email];
+      if (!user || user.password !== pass) { alert("بيانات الدخول غير صحيحة."); return; }
+
+      setCurrentUser({ name: user.name, email: user.email });
+      alert("تم تسجيل الدخول بنجاح.");
+    }
+
+    function logoutUser() { setCurrentUser(null); alert("تم تسجيل الخروج."); }
+
+    function updateGreetingUI() {
+      const user = getCurrentUser();
+      const greetEl = document.getElementById("user-greeting");
+      const logoutBtn = document.getElementById("logout-btn");
+      if (user) {
+        greetEl.textContent = "أهلاً، " + user.name.split(" ")[0];
+        logoutBtn.style.display = "inline-block";
+      } else {
+        greetEl.textContent = "";
+        logoutBtn.style.display = "none";
+      }
+    }
+
+    // ===== Orders =====
+    function loadOrdersUI() {
+      const user = getCurrentUser();
+      const listEl = document.getElementById("orders-list");
+      const emptyEl = document.getElementById("orders-empty");
+      listEl.innerHTML = "";
+
+      if (!user) {
+        emptyEl.textContent = "سجّل دخولك لعرض الطلبات المرتبطة بحسابك.";
+        emptyEl.style.display = "block";
+        return;
+      }
+
+      const allOrders = getOrders();
+      const userOrders = allOrders.filter(o => o.email === user.email);
+
+      if (userOrders.length === 0) {
+        emptyEl.textContent = "لا يوجد طلبات محفوظة لهذا الحساب حتى الآن.";
+        emptyEl.style.display = "block";
+        return;
+      }
+
+      emptyEl.style.display = "none";
+      userOrders.forEach(order => {
+        const itemsHtml = order.items.map(it =>
+          `<li>${it.name} – ${it.price} شيكل${it.size ? " (مقاس: " + it.size + ")" : ""}</li>`
+        ).join("");
+
+        const notesBlock = (order.notes && order.notes.trim())
+          ? `<div class="note-small" style="margin-top:8px;"><strong>ملاحظات:</strong> ${escapeHtml(order.notes)}</div>`
+          : "";
+
+        listEl.innerHTML += `
+          <div class="order-card">
+            <div class="order-header">
+              <div>طلب رقم: ${order.id}</div>
+              <div>${order.date}</div>
+            </div>
+            <div class="order-meta">المنطقة: ${order.region || "-"} – المجموع: ${order.grandTotal} شيكل</div>
+            <ul class="order-items">${itemsHtml}</ul>
+            ${notesBlock}
+          </div>
+        `;
+      });
+    }
+
+    function saveOrderSnapshot(region, grandTotal, notes) {
+      const user = getCurrentUser();
+      if (!user) return;
+
+      const allOrders = getOrders();
+      const order = {
+        id: Date.now().toString().slice(-6),
+        email: user.email,
+        date: new Date().toLocaleString("ar-EG"),
+        items: cart.map(c => ({ name: c.name, price: c.price, size: c.size || null })),
+        region,
+        grandTotal,
+        notes: notes || ""
+      };
+      allOrders.push(order);
+      saveOrders(allOrders);
+      loadOrdersUI();
+    }
+
+    function escapeHtml(str) {
+      return (str || "")
+        .replaceAll("&", "&amp;")
+        .replaceAll("<", "&lt;")
+        .replaceAll(">", "&gt;")
+        .replaceAll('"', "&quot;")
+        .replaceAll("'", "&#039;");
+    }
+
+    // ===== Checkout via WhatsApp =====
+    function fakeCheckout() {
+      if (cart.length === 0) { alert("السلة فارغة."); return; }
+
+      const name = document.getElementById("name").value.trim();
+      const phone = document.getElementById("phone").value.trim();
+      const phoneCode = document.getElementById("phone-code").value;
+      const city = document.getElementById("city").value.trim();
+      const region = document.getElementById("region").value;
+      const address = document.getElementById("address").value.trim();
+      const notes = document.getElementById("notes").value.trim();
+      const discountCode = (document.getElementById("discount-code").value || "").trim().toUpperCase();
+      const codTerms = document.getElementById("cod-terms").checked;
+
+      if (!name || !phone || !city || !address || !region) {
+        alert("رجاءً املأ جميع بيانات التوصيل واختر المنطقة.");
+        return;
+      }
+      if (!codTerms) {
+        alert("يجب الموافقة على شروط الدفع عند الاستلام قبل إرسال الطلب.");
+        return;
+      }
+
+      const itemsTotal = cart.reduce((sum, item) => sum + item.price, 0);
+      const shipping = calculateShipping(itemsTotal, region);
+
+      const currentUser = getCurrentUser();
+      let discountAmount = 0;
+      if (currentUser && discountCode === "BOOTAK10" && itemsTotal >= 150) discountAmount = 10;
+
+      const grandTotal = itemsTotal + shipping - discountAmount;
+
+      saveOrderSnapshot(region, grandTotal, notes);
+
+      const regionText =
+        region === "westbank" ? "الضفة" :
+        region === "jerusalem" ? "القدس" :
+        region === "inside" ? "الداخل" : region;
+
+      let msg = "طلب جديد من موقع Bootak%0A%0A";
+      msg += "*بيانات الزبون*%0A";
+      msg += `الاسم: ${name}%0A`;
+      msg += `رقم الواتساب: +${phoneCode}${phone}%0A`;
+      msg += `المدينة/القرية: ${city}%0A`;
+      msg += `المنطقة: ${regionText}%0A`;
+      msg += `العنوان التفصيلي: ${address}%0A`;
+
+      if (notes) {
+        msg += `%0A*ملاحظات الزبون*%0A${encodeURIComponent(notes)}%0A`;
+      }
+
+      msg += "%0A*محتوى السلة*%0A";
+      cart.forEach((item, idx) => {
+        msg += `${idx + 1}- ${item.name} – ${item.price} شيكل`;
+        if (item.size) msg += ` – مقاس: ${item.size}`;
+        if (item.extra) msg += ` – ${item.extra}`;
+        msg += "%0A";
+      });
+
+      msg += `%0Aمجموع المنتجات: ${itemsTotal} شيكل%0A`;
+      msg += `سعر التوصيل: ${shipping} شيكل%0A`;
+      if (discountAmount > 0) msg += `خصم كوبون (${discountCode}): -${discountAmount} شيكل%0A`;
+      msg += `المجموع النهائي المطلوب: ${grandTotal} شيكل%0A%0A`;
+      msg += "طريقة الدفع: نقدًا عند الاستلام.%0A";
+      msg += "مدة الاستلام المتوقعة من 10 إلى 12 يوم عمل.%0A";
+
+      const bootakPhone = "972599992528";
+      const url = `https://wa.me/${bootakPhone}?text=${msg}`;
+      window.open(url, "_blank");
+    }
+
+    // ===== Side Menu / Scroll / WhatsApp Direct =====
+    function toggleSideMenu(force) {
+      const overlay = document.getElementById("side-menu-overlay");
+      const menu = document.getElementById("side-menu");
+      let open = typeof force === "boolean" ? force : !overlay.classList.contains("open");
+      if (open) { overlay.classList.add("open"); menu.classList.add("open"); }
+      else { overlay.classList.remove("open"); menu.classList.remove("open"); }
+    }
+
+    function scrollToCart() {
+      const section = document.getElementById("cart-section");
+      window.scrollTo({ top: section.offsetTop - 80, behavior: "smooth" });
+    }
+
+    function openDirectWhatsApp() {
+      const bootakPhone = "972599992528";
+      window.open(`https://wa.me/${bootakPhone}`, "_blank");
+    }
+
+    // ===== Init =====
+    document.addEventListener("DOMContentLoaded", () => {
+      document.getElementById("footer-year").textContent = new Date().getFullYear().toString();
+      renderProductsGrid();
+      renderPackagesGrid();
+      renderSlippersGrid();
+      renderBoxersGrid();
+      renderSwimGrid();
+      updateGreetingUI();
+      loadOrdersUI();
+      updateCartUI();
+    });
+  </script>
+</body>
+</html>
